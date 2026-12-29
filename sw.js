@@ -1,7 +1,7 @@
 /* Super Cats: keeps a copy of the page on the device, so it opens without internet.
    Only this app's own files are stored.
    The build replaces a version, so phones and tablets pick up the new files after an update. */
-const CACHE = 'super-cats-310ea652e342';
+const CACHE = 'super-cats-f831cb86f134';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
