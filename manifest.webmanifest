@@ -1,0 +1,16 @@
+{
+  "name": "Super Cats 超級貓咪",
+  "short_name": "Super Cats",
+  "description": "A lifelike cat that grows up in real time. 跟真貓一樣慢慢長大的貓咪。",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#cdbfa9",
+  "theme_color": "#cdbfa9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
